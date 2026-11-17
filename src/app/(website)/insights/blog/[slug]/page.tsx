@@ -113,7 +113,7 @@ export default async function SingleBlogPage({ params }: Props) {
 
             {/* Article Main Headline */}
             <div className="space-y-4 max-w-4xl">
-              <h1 className="text-3xl sm:text-4xl lg:text-4xl font-black text-[#1e1b4b] tracking-tight leading-[1.15]">
+              <h1 className="text-3xl sm:text-4xl lg:text-4xl font-bold text-[#1e1b4b] tracking-tight leading-[1.3]">
                 {post.title}
               </h1>
 
@@ -198,7 +198,7 @@ export default async function SingleBlogPage({ params }: Props) {
                           <div className="text-[10px] font-mono font-bold text-pink-600 uppercase tracking-widest">
                             Section {String(i + 1).padStart(2, "0")}
                           </div>
-                          <h2 className="text-2xl sm:text-3xl font-extrabold text-[#1e1b4b] tracking-tight">
+                          <h2 className="text-2xl sm:text-3xl font-bold text-[#1e1b4b] tracking-tight">
                             {sec.heading}
                           </h2>
                         </div>
@@ -299,7 +299,7 @@ export default async function SingleBlogPage({ params }: Props) {
                       <Sparkles className="w-3 h-3" /> Growth Advisory
                     </div>
 
-                    <h3 className="text-lg font-black uppercase tracking-tight text-white leading-snug">
+                    <h3 className="text-lg font-bold uppercase tracking-tight text-white leading-snug">
                       Need Help Executing This Strategy?
                     </h3>
 
@@ -336,7 +336,7 @@ export default async function SingleBlogPage({ params }: Props) {
         <section className="py-5 bg-slate-50/60 border-t border-slate-100">
           <div className="max-w-6xl 2xl:max-w-7xl mx-auto px-6 space-y-10">
             <div className="flex items-center justify-between border-b border-slate-200/80 pb-4">
-              <h2 className="text-2xl font-black uppercase tracking-tight text-[#1e1b4b]">
+              <h2 className="text-2xl font-bold uppercase tracking-tight text-[#1e1b4b]">
                 More Industry Insights
               </h2>
               <Link href="/insights/blog" className="text-xs font-bold text-pink-600 hover:underline flex items-center gap-1">

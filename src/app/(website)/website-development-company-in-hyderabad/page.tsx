@@ -45,9 +45,7 @@ export default function WebServicePage() {
 
       <main className="flex-grow">
         {/* HERO SECTION — Modern Clean Studio Layout */}
-        <ScrollReveal direction="up">
-          <WebDevHero />
-        </ScrollReveal>
+        <WebDevHero />
 
         {/* SECTION 1: WEBSITE DEVELOPMENT SERVICES BUILT AROUND YOUR BUSINESS */}
         <ScrollReveal direction="up">

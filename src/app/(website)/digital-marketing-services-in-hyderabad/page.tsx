@@ -16,9 +16,7 @@ export default function DigitalMarketingPage() {
       <Header />
 
       <main className="flex-grow w-full max-w-full overflow-x-hidden">
-        <ScrollReveal direction="up">
-          <DigitalMarketingHero />
-        </ScrollReveal>
+        <DigitalMarketingHero />
 
         <ScrollReveal direction="up">
           <DigitalMarketingCapabilities />

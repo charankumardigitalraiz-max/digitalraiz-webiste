@@ -10,10 +10,10 @@ export default function AdminBlogsPage() {
 
   const blogPosts = [
     {
-      slug: "10-digital-marketing-strategies-scaling-hyderabad-businesses-in-2026",
-      title: "10 Digital Marketing Strategies Scaling Hyderabad Businesses in 2026",
-      author: "Digital Raiz Team",
-      category: "Digital Marketing",
+      slug: "enterprise-mobile-app-development-in-2026-strategies-technologies-best-practices",
+      title: "Enterprise Mobile App Development in 2026: Strategies, Technologies and Best Practices",
+      author: "Aditya Sharma",
+      category: "Mobile & AI",
       date: "2026-08-28",
       views: "1.4K",
       status: "Published",

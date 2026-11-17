@@ -6,21 +6,20 @@ import { CheckCircle2, TrendingUp, Zap } from "lucide-react";
 
 export default function DigitalMarketingHero() {
   return (
-    <section className="relative overflow-hidden bg-white pt-14 pb-8 sm:pt-20 sm:pb-10 lg:py-10 border-b border-slate-100">
+    <section className="relative overflow-hidden bg-white pt-20 pb-10 sm:pt-24 sm:pb-12 lg:pt-16 lg:pb-14 border-b border-slate-100">
       <div className="max-w-6xl 2xl:max-w-7xl mx-auto px-6 w-full relative z-10">
-        <div className="flex flex-col lg:flex-row gap-10 lg:gap-8 items-center py-10 lg:py-14">
+        <div className="flex flex-col lg:flex-row gap-10 lg:gap-8 items-center lg:items-start">
 
           {/* LEFT COLUMN — High-Impact Typography & Action CTAs */}
           <ScrollReveal direction="left" className="flex-grow space-y-7 text-center lg:text-left max-w-[560px] order-last lg:order-first">
             <h1 className="space-y-1">
-              <span className="block text-[10px] font-semibold text-slate-400 tracking-[0.3em]">Scale Your Visibility & Revenue</span>
-              <span className="block text-4xl sm:text-5xl lg:text-[3.5rem] font-black tracking-tight text-[#1e1b4b] leading-[0.95]">
+              <span className="block text-4xl sm:text-5xl lg:text-[3.5rem] font-bold tracking-tight text-[#1e1b4b] leading-[0.95]">
                 Digital Marketing
               </span>
-              <span className="block text-4xl sm:text-5xl lg:text-[3.5rem] font-black tracking-tight leading-[0.95] bg-gradient-to-r from-pink-500 via-violet-600 to-indigo-600 bg-clip-text text-transparent">
+              <span className="block text-4xl sm:text-5xl lg:text-[3.5rem] font-bold tracking-tight leading-[0.95] bg-gradient-to-r from-pink-500 via-violet-600 to-indigo-600 bg-clip-text text-transparent">
                 Services in Hyderabad
               </span>
-              <span className="block text-2xl sm:text-3xl lg:text-[2rem] font-black tracking-tight text-slate-400 leading-[0.95] pt-1">
+              <span className="block text-2xl sm:text-3xl lg:text-[2rem] font-bold tracking-tight text-slate-400 leading-[0.95] pt-1">
                 For Brands Ready to Grow
               </span>
             </h1>

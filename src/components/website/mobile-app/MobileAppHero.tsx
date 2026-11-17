@@ -3,7 +3,7 @@
 import React from "react";
 import ScrollReveal from "@/components/ScrollReveal";
 import { openContactModal } from "@/components/ContactModal";
-import { Sparkles, ArrowRight, ExternalLink, Smartphone, Star, ShieldCheck, Award, Cpu } from "lucide-react";
+import { ArrowRight, ExternalLink, Smartphone, Star, ShieldCheck, Award, Cpu } from "lucide-react";
 
 export default function MobileAppHero() {
   const stats = [
@@ -14,24 +14,18 @@ export default function MobileAppHero() {
   ];
 
   return (
-    <section className="relative overflow-x-hidden bg-white pt-14 pb-8 sm:pt-20 sm:pb-10 lg:py-10 border-b border-slate-100">
+    <section className="relative overflow-hidden bg-white pt-20 pb-10 sm:pt-24 sm:pb-12 lg:pt-16 lg:pb-14 border-b border-slate-100">
       <div className="max-w-6xl 2xl:max-w-7xl mx-auto px-6 w-full relative z-10">
 
         {/* Hero Main Grid */}
-        <div className="flex flex-col lg:flex-row gap-6 lg:gap-8 items-center py-2 sm:py-6 lg:py-14">
+        <div className="flex flex-col lg:flex-row gap-6 lg:gap-8 items-center lg:items-start">
 
           {/* LEFT — H1 & Intro Copy */}
           <ScrollReveal direction="left" className="flex-grow space-y-7 text-center lg:text-left max-w-[560px] w-full order-last lg:order-first">
-            <h1 className="space-y-3">
-              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-pink-50 border border-pink-100 text-[10px] font-mono font-bold text-pink-600 uppercase tracking-widest w-fit">
-                <Sparkles className="w-3.5 h-3.5 text-pink-500" />
-                Engineering Scalable Mobile Products
-              </div>
-              <span className="block text-3xl sm:text-4xl md:text-5xl lg:text-5xl font-black tracking-tight text-[#1e1b4b] leading-tight">
-                Mobile App Development Company{" "}
-                <span className="bg-gradient-to-r from-pink-500 via-violet-600 to-indigo-600 bg-clip-text text-transparent">
-                  in Hyderabad
-                </span>
+            <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-5xl font-bold tracking-tight text-[#1e1b4b] leading-tight">
+              Mobile App Development Company{" "}
+              <span className="bg-gradient-to-r from-pink-500 via-violet-600 to-indigo-600 bg-clip-text text-transparent">
+                in Hyderabad
               </span>
             </h1>
 
@@ -73,10 +67,10 @@ export default function MobileAppHero() {
           </ScrollReveal>
 
           {/* RIGHT — Clean Realistic Smartphone Showcase */}
-          <ScrollReveal direction="right" delay={150} className="relative w-full lg:w-[480px] shrink-0 flex justify-center items-center py-2 sm:py-6 order-first lg:order-last">
+          <ScrollReveal direction="right" delay={150} className="relative w-full lg:w-[480px] shrink-0 flex justify-center items-center py-2 sm:py-4 lg:py-0 order-first lg:order-last">
 
             {/* Smartphone Device Frame */}
-            <div className="relative w-[250px] sm:w-[270px] h-[500px] sm:h-[530px] rounded-[38px] border-[6px] border-slate-900 bg-slate-950 overflow-hidden shadow-2xl transition-all duration-500 hover:scale-[1.03] hover:shadow-pink-500/10 group">
+            <div className="relative w-[240px] sm:w-[260px] h-[480px] sm:h-[500px] rounded-[38px] border-[6px] border-slate-900 bg-slate-950 overflow-hidden shadow-2xl transition-all duration-500 hover:scale-[1.03] hover:shadow-pink-500/10 group">
 
               {/* Dynamic Island / Notch */}
               <div className="absolute top-2.5 left-1/2 -translate-x-1/2 w-16 h-3.5 bg-slate-900 rounded-full z-30 flex items-center justify-end px-1.5">
@@ -97,7 +91,7 @@ export default function MobileAppHero() {
             </div>
 
             {/* Floating Badge 1 — Top Left */}
-            <div className="absolute top-6 -left-3 sm:left-0 bg-white rounded-2xl p-3 shadow-[0_8px_24px_rgba(0,0,0,0.08)] border border-slate-100 flex items-center gap-3 animate-[float_3.5s_ease-in-out_infinite] z-30">
+            <div className="absolute top-4 -left-2 sm:left-0 bg-white rounded-2xl p-3 shadow-[0_8px_24px_rgba(0,0,0,0.08)] border border-slate-100 flex items-center gap-3 animate-[float_3.5s_ease-in-out_infinite] z-30">
               <div className="w-8 h-8 rounded-xl bg-pink-50 flex items-center justify-center text-pink-500 shrink-0">
                 <Smartphone className="w-4 h-4" />
               </div>
@@ -108,7 +102,7 @@ export default function MobileAppHero() {
             </div>
 
             {/* Floating Badge 2 — Top Right */}
-            <div className="absolute top-20 -right-3 sm:right-0 bg-white rounded-2xl p-3 shadow-[0_8px_24px_rgba(0,0,0,0.08)] border border-slate-100 flex items-center gap-3 animate-[float_4s_ease-in-out_1s_infinite] z-30">
+            <div className="absolute top-16 -right-2 sm:right-0 bg-white rounded-2xl p-3 shadow-[0_8px_24px_rgba(0,0,0,0.08)] border border-slate-100 flex items-center gap-3 animate-[float_4s_ease-in-out_1s_infinite] z-30">
               <div className="w-8 h-8 rounded-xl bg-amber-50 flex items-center justify-center text-amber-500 shrink-0">
                 <Star className="w-4 h-4 fill-amber-500" />
               </div>
@@ -119,7 +113,7 @@ export default function MobileAppHero() {
             </div>
 
             {/* Floating Badge 3 — Bottom Right */}
-            <div className="absolute bottom-10 -right-2 sm:right-2 bg-white rounded-2xl p-3 shadow-[0_8px_24px_rgba(0,0,0,0.08)] border border-slate-100 flex items-center gap-3 animate-[float_4.5s_ease-in-out_0.5s_infinite] z-30">
+            <div className="absolute bottom-6 -right-2 sm:right-2 bg-white rounded-2xl p-3 shadow-[0_8px_24px_rgba(0,0,0,0.08)] border border-slate-100 flex items-center gap-3 animate-[float_4.5s_ease-in-out_0.5s_infinite] z-30">
               <div className="w-8 h-8 rounded-xl bg-emerald-50 flex items-center justify-center text-emerald-500 shrink-0">
                 <ShieldCheck className="w-4 h-4" />
               </div>

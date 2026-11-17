@@ -14,9 +14,7 @@ export default function InfluencerMarketingPage() {
       <Header />
 
       <main className="flex-grow">
-        <ScrollReveal direction="up">
-          <InfluencerMarketingHero />
-        </ScrollReveal>
+        <InfluencerMarketingHero />
 
         <ScrollReveal direction="up" delay={50}>
           <InfluencerPlatformTicker />

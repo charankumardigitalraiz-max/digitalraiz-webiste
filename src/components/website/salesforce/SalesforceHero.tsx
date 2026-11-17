@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useRef, useState, useEffect } from "react";
-import { ArrowRight, CheckCircle2, Sparkles, ChevronRight, Zap, Cloud, Award, ShieldCheck } from "lucide-react";
+import { ArrowRight, CheckCircle2, ChevronRight, Zap, Cloud, Award, ShieldCheck } from "lucide-react";
 import ScrollReveal from "@/components/ScrollReveal";
 import { openContactModal } from "@/components/ContactModal";
 
@@ -38,18 +38,13 @@ export default function SalesforceHero() {
   ];
 
   return (
-    <section className="relative overflow-hidden bg-white pt-24 pb-10 sm:pt-28 sm:pb-12 lg:pt-24 lg:pb-14">
+    <section className="relative overflow-hidden bg-white pt-20 pb-10 sm:pt-24 sm:pb-12 lg:pt-16 lg:pb-14 border-b border-slate-100">
       <div className="max-w-6xl 2xl:max-w-7xl mx-auto px-6 w-full relative z-10">
-        <div className="flex flex-col lg:flex-row gap-10 lg:gap-12 items-center">
+        <div className="flex flex-col lg:flex-row gap-10 lg:gap-12 items-center lg:items-start">
 
           {/* LEFT — Typography & Intro Copy */}
           <ScrollReveal direction="left" className="flex-grow space-y-6 text-center lg:text-left max-w-2xl order-last lg:order-first">
-            {/* <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-pink-50 border border-pink-100 text-[9px] font-mono font-bold text-pink-600 uppercase tracking-widest">
-              <Sparkles className="w-3 h-3 text-pink-500" />
-              <span>Salesforce Cloud Solutions &amp; CRM Modernization</span>
-            </div> */}
-
-            <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 tracking-tight leading-tight">
+            <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-slate-900 tracking-tight leading-tight">
               Transform Your Business with{" "}
               <span className="bg-gradient-to-r from-pink-500 via-violet-600 to-indigo-600 bg-clip-text text-transparent">
                 Salesforce Solutions

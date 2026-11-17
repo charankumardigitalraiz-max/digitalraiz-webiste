@@ -2,24 +2,19 @@
 
 import React from "react";
 import Image from "next/image";
-import { ArrowRight, Building2 } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import { openContactModal } from "@/components/ContactModal";
 import ScrollReveal from "@/components/ScrollReveal";
 
 export default function SapHero() {
   return (
-    <section className="relative pt-16 pb-8 sm:pt-18 sm:pb-10 lg:pt-8 lg:pb-10 bg-white border-b border-slate-100 overflow-hidden">
+    <section className="relative pt-20 pb-10 sm:pt-24 sm:pb-12 lg:pt-16 lg:pb-14 bg-white border-b border-slate-100 overflow-hidden">
       <div className="absolute inset-0 bg-gradient-to-tr from-slate-50 via-white to-pink-50/20 pointer-events-none" />
 
-      <div className="max-w-6xl mx-auto px-6 w-full relative z-10 flex flex-col lg:flex-row gap-12 items-center">
+      <div className="max-w-6xl 2xl:max-w-7xl mx-auto px-6 w-full relative z-10 flex flex-col lg:flex-row gap-12 items-center lg:items-start">
         {/* Left Content Column */}
         <ScrollReveal direction="left" className="space-y-6 flex-grow max-w-2xl order-last lg:order-first">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-pink-50 border border-pink-100 text-[10px] font-mono font-bold uppercase tracking-widest text-pink-600 shadow-2xs">
-            <Building2 className="w-3.5 h-3.5" />
-            SAP Cloud Services
-          </div>
-
-          <h1 className="text-3xl sm:text-4xl md:text-5xl font-black tracking-tight text-slate-900 leading-tight">
+          <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold tracking-tight text-slate-900 leading-tight">
             SAP Cloud Services{" "}
             <span className="bg-gradient-to-r from-pink-500 via-violet-600 to-indigo-600 bg-clip-text text-transparent">
               for the Intelligent Enterprise

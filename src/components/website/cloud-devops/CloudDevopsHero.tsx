@@ -8,14 +8,14 @@ import ScrollReveal from "@/components/ScrollReveal";
 
 export default function CloudDevopsHero() {
   return (
-    <section className="relative pt-16 pb-8 sm:pt-18 sm:pb-10 lg:pt-8 lg:pb-10 bg-white border-b border-slate-100 overflow-hidden">
+    <section className="relative pt-20 pb-10 sm:pt-24 sm:pb-12 lg:pt-16 lg:pb-14 bg-white border-b border-slate-100 overflow-hidden">
       <div className="absolute inset-0 bg-gradient-to-tr from-slate-50 via-white to-indigo-50/15 pointer-events-none" />
 
-      <div className="max-w-6xl mx-auto px-6 w-full relative z-10 flex flex-col lg:flex-row gap-12 items-center">
+      <div className="max-w-6xl 2xl:max-w-7xl mx-auto px-6 w-full relative z-10 flex flex-col lg:flex-row gap-12 items-center lg:items-start">
         {/* Left Content Column */}
         <ScrollReveal direction="left" className="space-y-6 flex-grow max-w-2xl order-last lg:order-first">
 
-          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 tracking-tight leading-tight">
+          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-slate-900 tracking-tight leading-tight">
             Cloud &amp; DevOps Services Built for <span className="bg-gradient-to-r from-indigo-600 via-violet-600 to-pink-600 bg-clip-text text-transparent">Continuous Digital Evolution</span>
           </h1>
 

@@ -111,7 +111,10 @@ export default function BlogSection() {
                   </span>
                 </div>
 
-                <h3 className="text-2xl sm:text-2xl font-black uppercase tracking-tight text-[#1e1b4b] transition-colors leading-tight">
+                <h3
+                  title={featuredPost.title}
+                  className="text-2xl sm:text-2xl font-bold group-hover:text-pink-600 uppercase tracking-tight text-[#1e1b4b] transition-colors leading-snug line-clamp-3"
+                >
                   {featuredPost.title}
                 </h3>
 
@@ -122,9 +125,9 @@ export default function BlogSection() {
                 {/* Key Takeaways Pills */}
                 <div className="space-y-2 pt-1">
                   <span className="text-[9px] font-mono font-bold text-slate-400 uppercase tracking-widest block">Key Insights:</span>
-                  <div className="space-y-1.5">
-                    {featuredPost.takeaways.slice(0, 3).map((t, idx) => (
-                      <div key={idx} className="flex items-start gap-2 text-xs font-semibold text-slate-700">
+                  <div className="space-y-2.5">
+                    {featuredPost.takeaways.slice(0, 2).map((t, idx) => (
+                      <div key={idx} className="flex items-start gap-2 text-xs font-semibold text-slate-700 leading-relaxed">
                         <CheckCircle2 className="w-3.5 h-3.5 text-pink-500 shrink-0 mt-0.5" />
                         <span>{t}</span>
                       </div>
@@ -183,7 +186,10 @@ export default function BlogSection() {
                       <span>{post.date}</span>
                     </div>
 
-                    <h3 className="text-sm font-bold text-[#1e1b4b] group-hover:text-pink-600 transition-colors tracking-tight leading-snug line-clamp-2">
+                    <h3
+                      title={post.title}
+                      className="text-sm font-bold text-[#1e1b4b] group-hover:text-pink-600 transition-colors tracking-tight leading-snug line-clamp-2"
+                    >
                       {post.title}
                     </h3>
 
@@ -240,7 +246,10 @@ export default function BlogSection() {
                       <span>{post.date}</span>
                     </div>
 
-                    <h3 className="text-lg font-bold text-[#1e1b4b] group-hover:text-pink-600 transition-colors tracking-tight leading-snug">
+                    <h3
+                      title={post.title}
+                      className="text-lg font-bold text-[#1e1b4b] group-hover:text-pink-600 transition-colors tracking-tight leading-snug"
+                    >
                       {post.title}
                     </h3>
 

@@ -15,23 +15,22 @@ export default function InfluencerMarketingHero() {
   ];
 
   return (
-    <section className="relative overflow-hidden bg-white pt-14 pb-8 sm:pt-20 sm:pb-10 lg:py-10 border-b border-slate-100">
-      <div className="max-w-6xl mx-auto px-6 w-full relative z-10">
+    <section className="relative overflow-hidden bg-white pt-20 pb-10 sm:pt-24 sm:pb-12 lg:pt-16 lg:pb-14 border-b border-slate-100">
+      <div className="max-w-6xl 2xl:max-w-7xl mx-auto px-6 w-full relative z-10">
 
         {/* Main Content Split */}
-        <div className="flex flex-col lg:flex-row gap-10 lg:gap-8 items-center py-10 lg:py-14">
+        <div className="flex flex-col lg:flex-row gap-10 lg:gap-8 items-center lg:items-start">
 
           {/* LEFT — Typography & Action CTAs */}
           <ScrollReveal direction="left" className="flex-grow space-y-7 text-center lg:text-left max-w-[540px] order-last lg:order-first">
             <h1 className="space-y-1">
-              <span className="block text-[10px] font-semibold text-slate-400 tracking-[0.3em] uppercase">Scale Your Reach &amp; Sales</span>
-              <span className="block text-4xl sm:text-5xl lg:text-[3.5rem] font-extrabold tracking-tight text-[#1e1b4b] leading-[0.95]">
+              <span className="block text-4xl sm:text-5xl lg:text-[3.5rem] font-bold tracking-tight text-[#1e1b4b] leading-[0.95]">
                 Influencer
               </span>
-              <span className="block text-4xl sm:text-5xl lg:text-[3.5rem] font-extrabold tracking-tight leading-[0.95] bg-gradient-to-r from-pink-500 via-violet-500 to-indigo-500 bg-clip-text text-transparent">
+              <span className="block text-4xl sm:text-5xl lg:text-[3.5rem] font-bold tracking-tight leading-[0.95] bg-gradient-to-r from-pink-500 via-violet-500 to-indigo-500 bg-clip-text text-transparent">
                 Marketing
               </span>
-              <span className="block text-4xl sm:text-5xl lg:text-[3.5rem] font-extrabold tracking-tight text-slate-200 leading-[0.95]">
+              <span className="block text-4xl sm:text-5xl lg:text-[3.5rem] font-bold tracking-tight text-slate-200 leading-[0.95]">
                 Campaigns
               </span>
             </h1>

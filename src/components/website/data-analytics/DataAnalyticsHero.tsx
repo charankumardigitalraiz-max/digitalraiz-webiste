@@ -4,7 +4,6 @@ import React from "react";
 import Image from "next/image";
 import {
   ArrowRight,
-  BarChart2,
   CheckCircle2,
   Lightbulb,
   ShieldCheck,
@@ -16,25 +15,19 @@ import { openContactModal } from "@/components/ContactModal";
 
 export default function DataAnalyticsHero() {
   return (
-    <section className="relative overflow-hidden bg-white pt-16 pb-8 sm:pt-20 sm:pb-10 lg:pt-16 lg:pb-12 border-b border-slate-100">
+    <section className="relative overflow-hidden bg-white pt-20 pb-10 sm:pt-24 sm:pb-12 lg:pt-16 lg:pb-14 border-b border-slate-100">
       {/* Background ambient lighting effects */}
       <div className="absolute top-12 left-1/2 -translate-x-1/2 w-full max-w-7xl h-96 bg-gradient-to-r from-pink-500/5 via-violet-500/5 to-indigo-500/5 blur-3xl pointer-events-none -z-10" />
 
-      <div className="max-w-6xl 2xl:max-w-7xl mx-auto px-4 sm:px-6 w-full relative z-10">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+      <div className="max-w-6xl 2xl:max-w-7xl mx-auto px-6 w-full relative z-10">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center lg:items-start">
           {/* LEFT — Typography & Content Flow (7 cols) */}
           <ScrollReveal
             direction="left"
             className="lg:col-span-7 space-y-6 text-center lg:text-left order-last lg:order-first"
           >
-            {/* Category Tag */}
-            {/* <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-pink-50 border border-pink-100 text-[10px] font-mono font-bold text-pink-600 uppercase tracking-widest shadow-2xs">
-              <BarChart2 className="w-3.5 h-3.5 text-pink-500" />
-              <span>Data Analytics &amp; Business Intelligence</span>
-            </div> */}
-
             {/* Main Headline */}
-            <h1 className="text-3xl sm:text-4xl lg:text-5xl font-black text-slate-900 tracking-tight leading-tight">
+            <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-slate-900 tracking-tight leading-tight">
               Data Analytics &amp; Business Intelligence Solutions That{" "}
               <span className="bg-gradient-to-r from-pink-500 via-violet-600 to-indigo-600 bg-clip-text text-transparent">
                 Turn Information Into Intelligence

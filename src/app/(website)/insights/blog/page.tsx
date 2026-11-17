@@ -83,8 +83,8 @@ export default function BlogsPage() {
                       key={cat}
                       onClick={() => setSelectedCategory(cat)}
                       className={`px-3 py-1 rounded-full text-xs font-bold transition-all duration-300 cursor-pointer ${selectedCategory === cat
-                          ? "bg-gradient-to-r from-pink-500 via-violet-600 to-indigo-600 text-white shadow-sm shadow-pink-500/20 scale-105"
-                          : "bg-white hover:bg-slate-100 text-slate-600 border border-slate-200/90"
+                        ? "bg-gradient-to-r from-pink-500 via-violet-600 to-indigo-600 text-white shadow-sm shadow-pink-500/20 scale-105"
+                        : "bg-white hover:bg-slate-100 text-slate-600 border border-slate-200/90"
                         }`}
                     >
                       {cat}
@@ -103,39 +103,41 @@ export default function BlogsPage() {
               <ScrollReveal direction="up">
                 <Link
                   href={`/insights/blog/${featuredPost.slug}`}
-                  className="group block bg-gradient-to-br from-slate-50/90 via-white to-pink-50/30 border border-slate-200/90 hover:border-pink-300 rounded-2xl p-4 sm:p-6 transition-all duration-300 hover:shadow-xl cursor-pointer relative overflow-hidden"
+                  className="group block bg-gradient-to-br from-slate-50/90 via-white to-pink-50/30 border border-slate-200/90 hover:border-pink-300 rounded-2xl transition-all duration-300 hover:shadow-xl cursor-pointer relative overflow-hidden"
                 >
-                  <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
-                    <div className="lg:col-span-6 rounded-xl overflow-hidden relative h-52 sm:h-64 lg:h-68 bg-slate-100">
+                  <div className="grid grid-cols-1 lg:grid-cols-12 items-stretch">
+                    <div className="lg:col-span-6 relative w-full h-64 sm:h-80 lg:h-full min-h-[260px] sm:min-h-[320px] overflow-hidden bg-slate-100">
                       <img
                         src={featuredPost.img}
                         alt={featuredPost.title}
                         className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 pointer-events-none"
                       />
-                      <div className="absolute top-3 left-3 bg-slate-900/90 backdrop-blur-sm text-white px-3 py-1 rounded-full text-[10px] font-mono font-bold uppercase tracking-wider shadow-md">
+                      <div className="absolute top-3 left-3 sm:top-4 sm:left-4 bg-slate-900/90 backdrop-blur-sm text-white px-3 py-1 rounded-full text-[10px] font-mono font-bold uppercase tracking-wider shadow-md">
                         Featured Publication
                       </div>
-                      <div className="absolute bottom-3 right-3 bg-slate-900/80 backdrop-blur-md px-2.5 py-1 rounded-full text-[10px] font-mono font-bold text-white flex items-center gap-1">
+                      <div className="absolute bottom-3 right-3 sm:bottom-4 sm:right-4 bg-slate-900/80 backdrop-blur-md px-2.5 py-1 rounded-full text-[10px] font-mono font-bold text-white flex items-center gap-1 shadow-md">
                         <Clock className="w-3.5 h-3.5 text-pink-400" />
                         {featuredPost.readTime}
                       </div>
                     </div>
 
-                    <div className="lg:col-span-6 space-y-3.5">
-                      <div className="flex items-center gap-3 text-xs font-mono font-bold text-pink-600">
-                        <span className="bg-pink-50 border border-pink-100 px-2.5 py-0.5 rounded-full uppercase text-[10px]">{featuredPost.category}</span>
-                        <span className="text-slate-400 text-[11px]">{featuredPost.date}</span>
+                    <div className="lg:col-span-6 p-5 sm:p-7 lg:p-8 flex flex-col justify-between space-y-4">
+                      <div className="space-y-3.5">
+                        <div className="flex items-center gap-3 text-xs font-mono font-bold text-pink-600">
+                          <span className="bg-pink-50 border border-pink-100 px-2.5 py-0.5 rounded-full uppercase text-[10px]">{featuredPost.category}</span>
+                          <span className="text-slate-400 text-[11px]">{featuredPost.date}</span>
+                        </div>
+
+                        <h2 className="text-xl sm:text-2xl lg:text-3xl font-bold tracking-tight text-[#1e1b4b] group-hover:text-pink-600 transition-colors leading-snug">
+                          {featuredPost.title}
+                        </h2>
+
+                        <p className="text-slate-600 text-xs sm:text-sm font-normal leading-relaxed line-clamp-3">
+                          {featuredPost.excerpt}
+                        </p>
                       </div>
 
-                      <h2 className="text-xl sm:text-2xl lg:text-3xl font-black tracking-tight text-[#1e1b4b] group-hover:text-pink-600 transition-colors leading-snug">
-                        {featuredPost.title}
-                      </h2>
-
-                      <p className="text-slate-600 text-xs sm:text-sm font-normal leading-relaxed line-clamp-3">
-                        {featuredPost.excerpt}
-                      </p>
-
-                      <div className="pt-2 flex items-center justify-between border-t border-slate-200/60">
+                      <div className="pt-4 flex items-center justify-between border-t border-slate-200/60 mt-auto">
                         <div className="text-xs font-bold text-slate-700 flex items-center gap-1.5">
                           <User className="w-3.5 h-3.5 text-pink-500" />
                           <span>{featuredPost.author.name}</span>

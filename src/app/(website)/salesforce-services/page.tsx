@@ -16,9 +16,7 @@ export default function SalesforceServicesPage() {
 
       <main className="flex-grow">
         {/* ── HERO SECTION ── */}
-        <ScrollReveal direction="up">
-          <SalesforceHero />
-        </ScrollReveal>
+        <SalesforceHero />
 
         {/* ── SECTION 1: 11 CORE SALESFORCE SERVICES ── */}
         <ScrollReveal direction="up">
