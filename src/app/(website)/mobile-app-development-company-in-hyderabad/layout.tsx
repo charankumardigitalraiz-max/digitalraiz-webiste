@@ -1,4 +1,5 @@
 import { Metadata } from "next";
+import { SITE_URL } from "@/constants/site";
 
 export const metadata: Metadata = {
   title: "Mobile App Development Company in Hyderabad | Digital Raiz",
@@ -16,7 +17,7 @@ export const metadata: Metadata = {
     "Digital Raiz Mobile Apps"
   ],
   alternates: {
-    canonical: "https://digitalraiz.com/mobile-app-development-company-in-hyderabad/"
+    canonical: `${SITE_URL}/mobile-app-development-company-in-hyderabad`
   },
   robots: {
     index: true,
@@ -26,7 +27,7 @@ export const metadata: Metadata = {
     title: "Mobile App Development Company in Hyderabad | Digital Raiz",
     description:
       "Digital Raiz is a mobile app development company in Hyderabad offering Android, iOS and cross-platform app development services to build scalable digital solutions.",
-    url: "https://digitalraiz.com/mobile-application",
+    url: `${SITE_URL}/mobile-app-development-company-in-hyderabad`,
     siteName: "Digital Raiz",
     locale: "en_US",
     type: "website"

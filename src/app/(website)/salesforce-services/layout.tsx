@@ -1,4 +1,5 @@
 import { Metadata } from "next";
+import { SITE_URL } from "@/constants/site";
 
 export const metadata: Metadata = {
   title: "Salesforce Services & Enterprise CRM Solutions | Digital Raiz",
@@ -17,7 +18,7 @@ export const metadata: Metadata = {
     "Digital Raiz Salesforce"
   ],
   alternates: {
-    canonical: "https://digitalraiz.com/salesforce-services"
+    canonical: `${SITE_URL}/salesforce-services`
   },
   robots: {
     index: true,
@@ -27,7 +28,7 @@ export const metadata: Metadata = {
     title: "Salesforce Services & Enterprise CRM Solutions | Digital Raiz",
     description:
       "Digital Raiz provides end-to-end Salesforce services including consulting, implementation, custom LWC & Apex development, Sales Cloud, Service Cloud, Marketing Cloud, CPQ, and integration.",
-    url: "https://digitalraiz.com/salesforce-services",
+    url: `${SITE_URL}/salesforce-services`,
     siteName: "Digital Raiz",
     locale: "en_US",
     type: "website"

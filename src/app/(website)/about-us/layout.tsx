@@ -1,4 +1,5 @@
 import { Metadata } from "next";
+import { SITE_URL } from "@/constants/site";
 
 export const metadata: Metadata = {
   title: "About Digital Raiz | Technology & Digital Solutions Company",
@@ -11,7 +12,7 @@ export const metadata: Metadata = {
     "Digital Agency Principles Vision Mission"
   ],
   alternates: {
-    canonical: "https://digitalraiz.com/about-us"
+    canonical: `${SITE_URL}/about-us`
   },
   robots: {
     index: true,
@@ -21,7 +22,7 @@ export const metadata: Metadata = {
     title: "About Digital Raiz | Technology & Digital Solutions Company",
     description:
       "Learn about Digital Raiz, a technology and digital solutions company in Hyderabad. Discover our vision, mission, methodology, and core principles shaping digital possibilities.",
-    url: "https://digitalraiz.com/about",
+    url: `${SITE_URL}/about-us`,
     siteName: "Digital Raiz",
     locale: "en_US",
     type: "website"

@@ -1,4 +1,5 @@
 import { Metadata } from "next";
+import { SITE_URL } from "@/constants/site";
 
 export const metadata: Metadata = {
   title: "Software Testing & QA Services in Hyderabad | Digital Raiz",
@@ -16,7 +17,7 @@ export const metadata: Metadata = {
     "Digital Raiz Software Testing"
   ],
   alternates: {
-    canonical: "https://digitalraiz.com/software-testing-quality-assurance"
+    canonical: `${SITE_URL}/software-testing-quality-assurance`
   },
   robots: {
     index: true,
@@ -26,7 +27,7 @@ export const metadata: Metadata = {
     title: "Software Testing & Quality Assurance Services | Digital Raiz",
     description:
       "Digital Raiz provides software testing and quality assurance (QA) services in Hyderabad, including test automation, manual QA, performance load testing, OWASP security audits, and API testing.",
-    url: "https://digitalraiz.com/software-testing-quality-assurance",
+    url: `${SITE_URL}/software-testing-quality-assurance`,
     siteName: "Digital Raiz",
     locale: "en_US",
     type: "website"

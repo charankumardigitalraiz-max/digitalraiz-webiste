@@ -3,6 +3,7 @@ import { Plus_Jakarta_Sans, Inter, Poppins, Lexend } from "next/font/google";
 import FloatingSocials from "@/components/FloatingSocials";
 import FloatingPortfolioWidget from "@/components/FloatingPortfolioWidget";
 import QueryProvider from "@/providers/QueryProvider";
+import { SITE_URL } from "@/constants/site";
 import "./globals.css";
 
 const plusJakarta = Plus_Jakarta_Sans({
@@ -34,7 +35,7 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://digitalraiz.com"),
+  metadataBase: new URL(SITE_URL),
   title: "IT Solutions Company in Hyderabad | Digital Raiz",
   description: "Digital solutions company in Hyderabad offering AI, cloud, software development, data analytics, SEO, digital marketing, and cybersecurity services to help businesses grow.",
   keywords: [
@@ -69,7 +70,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "IT Solutions Company in Hyderabad | Digital Raiz",
     description: "Digital solutions company in Hyderabad offering AI, cloud, software development, data analytics, SEO, digital marketing, and cybersecurity services to help businesses grow.",
-    url: "https://digitalraiz.com/",
+    url: SITE_URL,
     siteName: "Digital Raiz",
     images: [
       {

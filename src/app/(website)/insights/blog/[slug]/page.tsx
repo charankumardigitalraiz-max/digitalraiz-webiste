@@ -6,6 +6,7 @@ import Link from "next/link";
 import ScrollReveal from "@/components/ScrollReveal";
 import ArticleShareBookmarkBar from "@/components/website/blogs/ArticleShareBookmarkBar";
 import { blogPostsData, getBlogPostBySlug } from "@/data/blogsData";
+import { SITE_URL } from "@/constants/site";
 import {
   Sparkles,
   ArrowRight,
@@ -44,12 +45,12 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     description: post.excerpt,
     keywords: post.tags,
     alternates: {
-      canonical: `https://digitalraiz.com/insights/blog/${post.slug}/`,
+      canonical: `${SITE_URL}/insights/blog/${post.slug}`,
     },
     openGraph: {
       title: post.title,
       description: post.excerpt,
-      url: `https://digitalraiz.com/insights/blog/${post.slug}/`,
+      url: `${SITE_URL}/insights/blog/${post.slug}`,
       siteName: "Digital Raiz",
       images: [
         {

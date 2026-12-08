@@ -10,6 +10,7 @@ import BlogSection from "@/components/website/home/BlogSection";
 import Contact from "@/components/website/home/Contact";
 import Footer from "@/components/Footer";
 import ScrollReveal from "@/components/ScrollReveal";
+import { SITE_URL } from "@/constants/site";
 
 export default function Home() {
   return (
@@ -24,10 +25,10 @@ export default function Home() {
             "@context": "https://schema.org",
             "@type": "WebSite",
             "name": "Digital Raiz Creative Solutions",
-            "url": "https://www.digitalraiz.co.in/",
+            "url": `${SITE_URL}/`,
             "potentialAction": {
               "@type": "SearchAction",
-              "target": "https://www.digitalraiz.co.in/?s={search_term_string}",
+              "target": `${SITE_URL}/?s={search_term_string}`,
               "query-input": "required name=search_term_string",
             },
           }),
@@ -44,85 +45,85 @@ export default function Home() {
                 "@type": "ListItem",
                 "position": 1,
                 "name": "About Us",
-                "item": "https://digitalraiz.co.in/about-us",
+                "item": `${SITE_URL}/about-us`,
               },
               {
                 "@type": "ListItem",
                 "position": 2,
                 "name": "Our Portfolio",
-                "item": "https://digitalraiz.co.in/portfolio",
+                "item": `${SITE_URL}/portfolio`,
               },
               {
                 "@type": "ListItem",
                 "position": 3,
                 "name": "Services",
-                "item": "https://www.digitalraiz.co.in/services",
+                "item": `${SITE_URL}/services`,
               },
               {
                 "@type": "ListItem",
                 "position": 4,
                 "name": "Mobile App Development Services",
-                "item": "https://digitalraiz.co.in/mobile-app-development-company-in-hyderabad",
+                "item": `${SITE_URL}/mobile-app-development-company-in-hyderabad`,
               },
               {
                 "@type": "ListItem",
                 "position": 5,
                 "name": "Website Development Services",
-                "item": "https://digitalraiz.co.in/website-development-company-in-hyderabad",
+                "item": `${SITE_URL}/website-development-company-in-hyderabad`,
               },
               {
                 "@type": "ListItem",
                 "position": 6,
                 "name": "AI & ML Generative AI Services",
-                "item": "https://digitalraiz.co.in/ai-ml-generative-ai-services",
+                "item": `${SITE_URL}/ai-ml-generative-ai-services`,
               },
               {
                 "@type": "ListItem",
                 "position": 7,
                 "name": "Data Analytics & Business Intelligence Services",
-                "item": "https://digitalraiz.co.in/data-analytics-business-intelligence",
+                "item": `${SITE_URL}/data-analytics-business-intelligence`,
               },
               {
                 "@type": "ListItem",
                 "position": 8,
                 "name": "Cybersecurity Services",
-                "item": "https://digitalraiz.co.in/cybersecurity-services",
+                "item": `${SITE_URL}/cybersecurity-services`,
               },
               {
                 "@type": "ListItem",
                 "position": 9,
                 "name": "SAP Cloud Services",
-                "item": "https://digitalraiz.co.in/sap-cloud-services",
+                "item": `${SITE_URL}/sap-cloud-services`,
               },
               {
                 "@type": "ListItem",
                 "position": 10,
                 "name": "Salesforce Services",
-                "item": "https://digitalraiz.co.in/salesforce-services",
+                "item": `${SITE_URL}/salesforce-services`,
               },
               {
                 "@type": "ListItem",
                 "position": 11,
                 "name": "Cloud & DevOps Services",
-                "item": "https://digitalraiz.co.in/cloud-devops-services",
+                "item": `${SITE_URL}/cloud-devops-services`,
               },
               {
                 "@type": "ListItem",
                 "position": 12,
                 "name": "Software Testing & Quality Assurance",
-                "item": "https://digitalraiz.co.in/software-testing-quality-assurance",
+                "item": `${SITE_URL}/software-testing-quality-assurance`,
               },
               {
                 "@type": "ListItem",
                 "position": 13,
                 "name": "Contact Us",
-                "item": "https://digitalraiz.co.in/contact",
+                "item": `${SITE_URL}/contact`,
               },
               {
                 "@type": "ListItem",
                 "position": 14,
                 "name": "Blogs",
-                "item": "https://www.digitalraiz.co.in/insights/blog",
+                "item": `${SITE_URL}/insights/blog`,
               },
             ],
           }),

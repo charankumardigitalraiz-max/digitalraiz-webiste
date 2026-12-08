@@ -1,4 +1,5 @@
 import { Metadata } from "next";
+import { SITE_URL } from "@/constants/site";
 
 export const metadata: Metadata = {
   title: "Cloud & DevOps Services for Modern Enterprises | Digital Raiz",
@@ -13,7 +14,7 @@ export const metadata: Metadata = {
     "Digital Raiz Cloud Services"
   ],
   alternates: {
-    canonical: "https://digitalraiz.com/cloud-devops-services"
+    canonical: `${SITE_URL}/cloud-devops-services`
   },
   robots: {
     index: true,
@@ -23,7 +24,7 @@ export const metadata: Metadata = {
     title: "Cloud & DevOps Services for Modern Enterprises | Digital Raiz",
     description:
       "Digital Raiz provides Cloud and DevOps services focused on cloud architecture, automation, continuous delivery, scalability and reliable digital infrastructure.",
-    url: "https://digitalraiz.com/cloud-devops-services",
+    url: `${SITE_URL}/cloud-devops-services`,
     siteName: "Digital Raiz",
     locale: "en_US",
     type: "website"

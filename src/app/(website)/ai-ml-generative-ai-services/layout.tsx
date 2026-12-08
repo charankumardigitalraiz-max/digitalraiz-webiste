@@ -1,4 +1,5 @@
 import { Metadata } from "next";
+import { SITE_URL } from "@/constants/site";
 
 export const metadata: Metadata = {
   title: "AI, ML & Generative AI Solutions | Digital Raiz",
@@ -12,7 +13,7 @@ export const metadata: Metadata = {
     "Digital Raiz AI Services"
   ],
   alternates: {
-    canonical: "https://digitalraiz.com/ai-ml-generative-ai-services"
+    canonical: `${SITE_URL}/ai-ml-generative-ai-services`
   },
   robots: {
     index: true,
@@ -22,7 +23,7 @@ export const metadata: Metadata = {
     title: "AI, ML & Generative AI Solutions | Digital Raiz",
     description:
       "Digital Raiz delivers AI, Machine Learning and Generative AI solutions for businesses, including intelligent applications, automation and AI-powered experiences.",
-    url: "https://digitalraiz.com/ai-ml-generative-ai-services",
+    url: `${SITE_URL}/ai-ml-generative-ai-services`,
     siteName: "Digital Raiz",
     locale: "en_US",
     type: "website"

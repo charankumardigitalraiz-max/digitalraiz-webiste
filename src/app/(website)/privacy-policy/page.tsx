@@ -2,12 +2,13 @@ import { Metadata } from "next";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import PrivacyPolicyView from "@/components/website/privacy-policy/PrivacyPolicyView";
+import { SITE_URL } from "@/constants/site";
 
 export const metadata: Metadata = {
   title: "Privacy Policy | Digital Raiz",
   description: "Read the official Privacy Policy of DigitalRaiz to understand how we collect, use, and protect your personal information and visitor data rights.",
   alternates: {
-    canonical: "https://digitalraiz.com/privacy-policy",
+    canonical: `${SITE_URL}/privacy-policy`,
   },
   robots: {
     index: true,

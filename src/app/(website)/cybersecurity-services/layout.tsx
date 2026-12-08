@@ -1,4 +1,5 @@
 import { Metadata } from "next";
+import { SITE_URL } from "@/constants/site";
 
 export const metadata: Metadata = {
   title: "Cybersecurity Services & Solutions for Digital Businesses | Digital Raiz",
@@ -19,7 +20,7 @@ export const metadata: Metadata = {
     "Digital Raiz Cybersecurity"
   ],
   alternates: {
-    canonical: "https://digitalraiz.com/cybersecurity-services/"
+    canonical: `${SITE_URL}/cybersecurity-services`
   },
   robots: {
     index: true,
@@ -29,7 +30,7 @@ export const metadata: Metadata = {
     title: "Cybersecurity Services & Solutions for Digital Businesses | Digital Raiz",
     description:
       "Digital Raiz provides cybersecurity services to strengthen applications, cloud infrastructure and digital environments through security testing, vulnerability assessment and risk management.",
-    url: "https://digitalraiz.com/cybersecurity-services/",
+    url: `${SITE_URL}/cybersecurity-services`,
     siteName: "Digital Raiz",
     locale: "en_US",
     type: "website"

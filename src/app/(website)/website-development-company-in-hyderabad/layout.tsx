@@ -1,4 +1,5 @@
 import { Metadata } from "next";
+import { SITE_URL } from "@/constants/site";
 
 export const metadata: Metadata = {
   title: "Website Development Company in Hyderabad | Digital Raiz",
@@ -25,13 +26,13 @@ export const metadata: Metadata = {
     "website developers in hyderabad"
   ],
   alternates: {
-    canonical: "https://digitalraiz.com/website-development-company-in-hyderabad/"
+    canonical: `${SITE_URL}/website-development-company-in-hyderabad`
   },
   openGraph: {
     title: "Website Development Company in Hyderabad | Digital Raiz",
     description:
       "Digital Raiz is a website development company in Hyderabad offering website design, web development, custom web applications, WordPress and e-commerce solutions.",
-    url: "https://digitalraiz.com/website-development-company-in-hyderabad/",
+    url: `${SITE_URL}/website-development-company-in-hyderabad`,
     siteName: "Digital Raiz",
     type: "website"
   }
