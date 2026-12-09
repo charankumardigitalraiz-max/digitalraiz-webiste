@@ -1,5 +1,4 @@
-"use client";
-
+import type { Metadata } from "next";
 import Header from "@/components/Header";
 import Hero from "@/components/website/home/Hero";
 import Services from "@/components/website/home/Services";
@@ -11,6 +10,12 @@ import Contact from "@/components/website/home/Contact";
 import Footer from "@/components/Footer";
 import ScrollReveal from "@/components/ScrollReveal";
 import { SITE_URL } from "@/constants/site";
+
+export const metadata: Metadata = {
+  alternates: {
+    canonical: SITE_URL,
+  },
+};
 
 export default function Home() {
   return (

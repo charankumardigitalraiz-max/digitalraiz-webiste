@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import ServiceCtaBanner from "@/components/ServiceCtaBanner";
@@ -7,6 +8,25 @@ import InfluencerPlatformTicker from "@/components/website/influencer-marketing/
 import InfluencerServicesGrid from "@/components/website/influencer-marketing/InfluencerServicesGrid";
 import InfluencerCreatorTiers from "@/components/website/influencer-marketing/InfluencerCreatorTiers";
 import InfluencerCampaignWorkflow from "@/components/website/influencer-marketing/InfluencerCampaignWorkflow";
+import { SITE_URL } from "@/constants/site";
+
+export const metadata: Metadata = {
+  title: "Influencer Marketing Agency & Creator Campaigns | Digital Raiz",
+  description:
+    "Scale your brand reach and sales with data-driven influencer marketing, creator matchmaking, UGC reels, and measurable ROAS campaigns by Digital Raiz.",
+  alternates: {
+    canonical: `${SITE_URL}/influencer-marketing`,
+  },
+  openGraph: {
+    title: "Influencer Marketing Agency & Creator Campaigns | Digital Raiz",
+    description:
+      "Scale your brand reach and sales with data-driven influencer marketing, creator matchmaking, UGC reels, and measurable ROAS campaigns by Digital Raiz.",
+    url: `${SITE_URL}/influencer-marketing`,
+    siteName: "Digital Raiz",
+    locale: "en_US",
+    type: "website",
+  },
+};
 
 export default function InfluencerMarketingPage() {
   return (
